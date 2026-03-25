@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeRealty - Premium Real Estate</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-inner"></div>
+            <p>LuxeRealty</p>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-left">
+                <span><i class="fas fa-phone-alt"></i> +91 78885 25380</span>
+                <span><i class="fas fa-envelope"></i> info@luxerealty.com</span>
+                <span><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</span>
+            </div>
+            <div class="top-right">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-building"></i></span>
+                <span class="logo-text">Luxe<span>Realty</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="tel:+917888525380" class="nav-cta"><i class="fas fa-phone-alt"></i> Call Now</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <div class="hero-badge">✦ Premium Living Redefined</div>
+                    <h1>Discover Your <span>Dream Home</span></h1>
+                    <p>Experience luxury living at its finest with our handpicked collection of premium properties across India's most sought-after locations.</p>
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary"><i class="fas fa-search"></i> Explore Projects</a>
+                        <a href="#" class="btn btn-outline" id="playVideoBtn"><i class="fas fa-play"></i> Watch Tour</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <div class="hero-badge">✦ World Class Amenities</div>
+                    <h1>Luxury <span>Apartments</span></h1>
+                    <p>Live in the lap of luxury with state-of-the-art amenities, breathtaking views, and unmatched comfort in every corner.</p>
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary"><i class="fas fa-building"></i> View Properties</a>
+                        <a href="contact.html" class="btn btn-outline"><i class="fas fa-calendar"></i> Book Visit</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920');">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <div class="hero-badge">✦ Invest In Your Future</div>
+                    <h1>Premium <span>Villas & Plots</span></h1>
+                    <p>Secure your future with high-return real estate investments in India's fastest-growing corridors and luxury destinations.</p>
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary"><i class="fas fa-home"></i> Browse Villas</a>
+                        <a href="contact.html" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Get Callback</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+        <div class="hero-scroll-down">
+            <a href="#search-section"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section" id="search-section">
+        <div class="container">
+            <div class="search-box">
+                <div class="search-tabs">
+                    <button class="search-tab active">Buy</button>
+                    <button class="search-tab">Rent</button>
+                    <button class="search-tab">Commercial</button>
+                </div>
+                <div class="search-form">
+                    <div class="search-field">
+                        <label><i class="fas fa-map-marker-alt"></i> Location</label>
+                        <select>
+                            <option>Select City</option>
+                            <option>Mumbai</option>
+                            <option>Delhi NCR</option>
+                            <option>Bangalore</option>
+                            <option>Hyderabad</option>
+                            <option>Pune</option>
+                            <option>Chennai</option>
+                            <option>Gurgaon</option>
+                            <option>Noida</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label><i class="fas fa-home"></i> Property Type</label>
+                        <select>
+                            <option>All Types</option>
+                            <option>Apartment</option>
+                            <option>Villa</option>
+                            <option>Penthouse</option>
+                            <option>Plot</option>
+                            <option>Townhouse</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label><i class="fas fa-bed"></i> Bedrooms</label>
+                        <select>
+                            <option>Any</option>
+                            <option>1 BHK</option>
+                            <option>2 BHK</option>
+                            <option>3 BHK</option>
+                            <option>4 BHK</option>
+                            <option>5+ BHK</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label><i class="fas fa-rupee-sign"></i> Budget</label>
+                        <select>
+                            <option>Any Price</option>
+                            <option>₹30L - ₹50L</option>
+                            <option>₹50L - ₹1Cr</option>
+                            <option>₹1Cr - ₹2Cr</option>
+                            <option>₹2Cr - ₹5Cr</option>
+                            <option>₹5Cr+</option>
+                        </select>
+                    </div>
+                    <button class="search-btn"><i class="fas fa-search"></i> Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-building"></i></div>
+                    <div class="stat-number" data-count="250">0</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                    <div class="stat-number" data-count="5000">0</div>
+                    <div class="stat-label">Happy Families</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="stat-number" data-count="35">0</div>
+                    <div class="stat-label">Awards Won</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">Cities Presence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="featured-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-star"></i> Featured Projects</span>
+                <h2>Our <span>Premium</span> Properties</h2>
+                <p>Handpicked luxury properties that define modern living with world-class amenities and prime locations.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600" alt="Luxe Heights">
+                        <div class="project-badge">New Launch</div>
+                        <div class="project-price">₹1.5 Cr Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Luxe Heights" data-price="₹1.5 Cr Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Luxury Apartment</div>
+                        <h3>Luxe Heights</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bandra West, Mumbai</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 3-4 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 1800-2400 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 2 Parking</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJMH12345</span>
+                            <button class="enquiry-btn-sm" data-project="Luxe Heights" data-price="₹1.5 Cr Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Royal Gardens">
+                        <div class="project-badge hot">Trending</div>
+                        <div class="project-price">₹2.8 Cr Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Royal Gardens Villa" data-price="₹2.8 Cr Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Premium Villa</div>
+                        <h3>Royal Gardens Villa</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Whitefield, Bangalore</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 4-5 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 3200-4500 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 3 Parking</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJKA67890</span>
+                            <button class="enquiry-btn-sm" data-project="Royal Gardens Villa" data-price="₹2.8 Cr Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600" alt="Skyline Towers">
+                        <div class="project-badge sold">Almost Sold</div>
+                        <div class="project-price">₹95 L Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Skyline Towers" data-price="₹95 L Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">High-Rise Apartment</div>
+                        <h3>Skyline Towers</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Sector 150, Noida</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 2-3 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 1200-1800 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 1 Parking</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJUP11223</span>
+                            <button class="enquiry-btn-sm" data-project="Skyline Towers" data-price="₹95 L Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="projects.html" class="btn btn-primary"><i class="fas fa-th-large"></i> View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-gem"></i> Why Choose Us</span>
+                <h2>What Makes Us <span>Different</span></h2>
+                <p>We're not just builders — we craft lifestyles, create communities, and build trust that lasts generations.</p>
+            </div>
+            <div class="why-us-grid">
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>RERA Approved</h3>
+                    <p>All our projects are RERA registered ensuring complete transparency, legal compliance, and buyer protection.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>We offer the most competitive prices directly from builders with no hidden charges or brokerage fees.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-clock"></i></div>
+                    <h3>On-Time Delivery</h3>
+                    <p>Our track record speaks for itself — 95% of our projects have been delivered on or before the promised date.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>From site visits to possession, our dedicated team is available round the clock to assist you at every step.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3>Legal Assistance</h3>
+                    <p>Free legal verification, documentation support, and home loan assistance from top banks at best rates.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-award"></i></div>
+                    <h3>Award Winning</h3>
+                    <p>Recognized by leading industry bodies for excellence in design, construction quality, and customer satisfaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Types -->
+    <section class="property-types-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-layer-group"></i> Property Types</span>
+                <h2>Explore By <span>Category</span></h2>
+                <p>Find exactly what you're looking for from our diverse range of property types.</p>
+            </div>
+            <div class="types-grid">
+                <div class="type-card">
+                    <div class="type-image" style="background-image: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400');">
+                        <div class="type-overlay">
+                            <i class="fas fa-building"></i>
+                            <h3>Apartments</h3>
+                            <p>120+ Properties</p>
+                            <a href="projects.html" class="btn btn-sm">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="type-card">
+                    <div class="type-image" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400');">
+                        <div class="type-overlay">
+                            <i class="fas fa-home"></i>
+                            <h3>Villas</h3>
+                            <p>85+ Properties</p>
+                            <a href="projects.html" class="btn btn-sm">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="type-card">
+                    <div class="type-image" style="background-image: url('https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=400');">
+                        <div class="type-overlay">
+                            <i class="fas fa-city"></i>
+                            <h3>Penthouses</h3>
+                            <p>30+ Properties</p>
+                            <a href="projects.html" class="btn btn-sm">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="type-card">
+                    <div class="type-image" style="background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400');">
+                        <div class="type-overlay">
+                            <i class="fas fa-map"></i>
+                            <h3>Plots</h3>
+                            <p>200+ Properties</p>
+                            <a href="projects.html" class="btn btn-sm">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="type-card">
+                    <div class="type-image" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=400');">
+                        <div class="type-overlay">
+                            <i class="fas fa-store"></i>
+                            <h3>Commercial</h3>
+                            <p>65+ Properties</p>
+                            <a href="projects.html" class="btn btn-sm">Explore <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-quote-left"></i> Testimonials</span>
+                <h2>What Our <span>Clients</span> Say</h2>
+                <p>Real stories from real homeowners who trusted us with their dream home.</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"LuxeRealty made our dream home a reality! The entire process from booking to possession was incredibly smooth. The quality of construction and attention to detail exceeded our expectations. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rajesh Kumar">
+                        <div>
+                            <h4>Rajesh Kumar</h4>
+                            <span>Homeowner, Luxe Heights</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"As a first-time buyer, I was overwhelmed with choices. LuxeRealty's team guided me through every step, helped with home loan processing, and ensured I got the best deal. The after-sales service is outstanding!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Sharma">
+                        <div>
+                            <h4>Priya Sharma</h4>
+                            <span>Homeowner, Skyline Towers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"I invested in two properties through LuxeRealty and both have given excellent returns. Their market knowledge and honest advice make them stand apart from other real estate companies. Truly professional!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Amit Patel">
+                        <div>
+                            <h4>Amit Patel</h4>
+                            <span>Investor, Royal Gardens</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-dots">
+                <span class="t-dot active" data-slide="0"></span>
+                <span class="t-dot" data-slide="1"></span>
+                <span class="t-dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-overlay"></div>
+        <div class="container cta-content">
+            <h2>Ready to Find Your Dream Home?</h2>
+            <p>Get exclusive access to pre-launch offers, best prices, and personalized property recommendations from our expert team.</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Schedule Visit</a>
+                <a href="https://wa.me/917888525380?text=Hi%20LuxeRealty!%20I%20want%20to%20know%20about%20your%20premium%20properties." class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners / Builders -->
+    <section class="partners-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-handshake"></i> Our Partners</span>
+                <h2>Trusted <span>Builder</span> Partners</h2>
+            </div>
+            <div class="partners-slider">
+                <div class="partner-logo">
+                    <div class="partner-box">Godrej Properties</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-box">DLF Limited</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-box">Lodha Group</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-box">Prestige Estates</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-box">Sobha Limited</div>
+                </div>
+                <div class="partner-logo">
+                    <div class="partner-box">Brigade Group</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-building"></i></span>
+                        <span class="logo-text">Luxe<span>Realty</span></span>
+                    </div>
+                    <p>India's most trusted premium real estate company delivering luxury homes and exceptional investment opportunities since 2005.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Popular Cities</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Mumbai</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Delhi NCR</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Bangalore</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hyderabad</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pune</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Chennai</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>123, Luxe Tower, MG Road,<br>Mumbai, Maharashtra 400001</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <p>+91 78885 25380<br>+91 98765 43211</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>info@luxerealty.com<br>sales@luxerealty.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeRealty. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i></p>
+                <p class="disclaimer">Disclaimer: This website is for informational purposes only. Prices, availability, and specifications are subject to change without notice.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox / Enquiry Modal -->
+    <div class="modal-overlay" id="enquiryModal">
+        <div class="modal">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <div class="modal-icon"><i class="fas fa-building"></i></div>
+                <h2>Get Instant Details</h2>
+                <p class="modal-project-name" id="modalProjectName">Project Name</p>
+                <p class="modal-project-price" id="modalProjectPrice">Price</p>
+            </div>
+            <form class="modal-form" id="enquiryForm">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name *</label>
+                    <input type="text" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-phone"></i> Phone Number *</label>
+                    <input type="tel" name="phone" placeholder="Enter your phone number" required pattern="[0-9]{10}" title="Please enter a valid 10-digit phone number">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email Address *</label>
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-comment"></i> Message</label>
+                    <textarea name="message" placeholder="I'm interested in this property. Please share details..." rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp btn-full"><i class="fab fa-whatsapp"></i> Send Enquiry on WhatsApp</button>
+                <p class="form-note"><i class="fas fa-lock"></i> Your information is secure and will not be shared.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="video-modal-overlay" id="videoModal">
+        <div class="video-modal">
+            <button class="modal-close" id="videoModalClose"><i class="fas fa-times"></i></button>
+            <div class="video-container">
+                <iframe id="videoFrame" src="" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917888525380?text=Hi%20LuxeRealty!%20I'm%20interested%20in%20your%20properties.%20Please%20share%20details." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

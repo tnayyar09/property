@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - LuxeRealty</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-left">
+                <span><i class="fas fa-phone-alt"></i> +91 78885 25380</span>
+                <span><i class="fas fa-envelope"></i> info@luxerealty.com</span>
+                <span><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</span>
+            </div>
+            <div class="top-right">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-building"></i></span>
+                <span class="logo-text">Luxe<span>Realty</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="tel:+917888525380" class="nav-cta"><i class="fas fa-phone-alt"></i> Call Now</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1920');">
+        <div class="banner-overlay"></div>
+        <div class="container banner-content">
+            <h1>Our <span>Projects</span></h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Projects</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>Property Type:</label>
+                    <select id="filterType">
+                        <option value="all">All Types</option>
+                        <option value="apartment">Apartment</option>
+                        <option value="villa">Villa</option>
+                        <option value="penthouse">Penthouse</option>
+                        <option value="plot">Plot</option>
+                        <option value="commercial">Commercial</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Location:</label>
+                    <select id="filterLocation">
+                        <option value="all">All Cities</option>
+                        <option value="mumbai">Mumbai</option>
+                        <option value="bangalore">Bangalore</option>
+                        <option value="delhi">Delhi NCR</option>
+                        <option value="hyderabad">Hyderabad</option>
+                        <option value="pune">Pune</option>
+                        <option value="noida">Noida</option>
+                        <option value="gurgaon">Gurgaon</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Status:</label>
+                    <select id="filterStatus">
+                        <option value="all">All Status</option>
+                        <option value="new-launch">New Launch</option>
+                        <option value="under-construction">Under Construction</option>
+                        <option value="ready-to-move">Ready to Move</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Budget:</label>
+                    <select id="filterBudget">
+                        <option value="all">Any Budget</option>
+                        <option value="under-50l">Under ₹50 Lakhs</option>
+                        <option value="50l-1cr">₹50L - ₹1 Crore</option>
+                        <option value="1cr-2cr">₹1Cr - ₹2 Crore</option>
+                        <option value="2cr-5cr">₹2Cr - ₹5 Crore</option>
+                        <option value="above-5cr">Above ₹5 Crore</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>BHK:</label>
+                    <select id="filterBHK">
+                        <option value="all">All BHK</option>
+                        <option value="1bhk">1 BHK</option>
+                        <option value="2bhk">2 BHK</option>
+                        <option value="3bhk">3 BHK</option>
+                        <option value="4bhk">4 BHK</option>
+                        <option value="5bhk">5+ BHK</option>
+                    </select>
+                </div>
+                <button class="filter-btn" id="filterBtn"><i class="fas fa-filter"></i> Apply Filters</button>
+                <button class="filter-reset" id="resetBtn"><i class="fas fa-undo"></i> Reset</button>
+            </div>
+            <div class="filter-results">
+                <span id="resultCount">Showing 12 projects</span>
+                <div class="view-toggle">
+                    <button class="view-btn active" id="gridView"><i class="fas fa-th-large"></i></button>
+                    <button class="view-btn" id="listView"><i class="fas fa-list"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-page-section section-padding">
+        <div class="container">
+            <div class="projects-grid" id="projectsContainer">
+
+                <!-- Project 1 -->
+                <div class="project-card" data-type="apartment" data-location="mumbai" data-status="new-launch" data-budget="1cr-2cr" data-bhk="3bhk">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600" alt="Luxe Heights">
+                        <div class="project-badge">New Launch</div>
+                        <div class="project-price">₹1.5 Cr Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Luxe Heights" data-price="₹1.5 Cr Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Luxury Apartment</div>
+                        <h3>Luxe Heights</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Bandra West, Mumbai</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 3-4 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 1800-2400 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 2 Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Swimming Pool"><i class="fas fa-swimming-pool"></i></span>
+                            <span title="Gym"><i class="fas fa-dumbbell"></i></span>
+                            <span title="Garden"><i class="fas fa-tree"></i></span>
+                            <span title="Clubhouse"><i class="fas fa-glass-cheers"></i></span>
+                            <span title="Security"><i class="fas fa-shield-alt"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJMH12345</span>
+                            <button class="enquiry-btn-sm" data-project="Luxe Heights" data-price="₹1.5 Cr Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-type="villa" data-location="bangalore" data-status="under-construction" data-budget="2cr-5cr" data-bhk="4bhk">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Royal Gardens">
+                        <div class="project-badge hot">Trending</div>
+                        <div class="project-price">₹2.8 Cr Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Royal Gardens Villa" data-price="₹2.8 Cr Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Premium Villa</div>
+                        <h3>Royal Gardens Villa</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Whitefield, Bangalore</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 4-5 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 3200-4500 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 3 Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Swimming Pool"><i class="fas fa-swimming-pool"></i></span>
+                            <span title="Tennis Court"><i class="fas fa-table-tennis"></i></span>
+                            <span title="Garden"><i class="fas fa-tree"></i></span>
+                            <span title="Theater"><i class="fas fa-film"></i></span>
+                            <span title="24/7 Security"><i class="fas fa-shield-alt"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJKA67890</span>
+                            <button class="enquiry-btn-sm" data-project="Royal Gardens Villa" data-price="₹2.8 Cr Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-type="apartment" data-location="noida" data-status="ready-to-move" data-budget="50l-1cr" data-bhk="2bhk">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600" alt="Skyline Towers">
+                        <div class="project-badge sold">Almost Sold</div>
+                        <div class="project-price">₹95 L Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Skyline Towers" data-price="₹95 L Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">High-Rise Apartment</div>
+                        <h3>Skyline Towers</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Sector 150, Noida</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 2-3 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 1200-1800 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 1 Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Swimming Pool"><i class="fas fa-swimming-pool"></i></span>
+                            <span title="Gym"><i class="fas fa-dumbbell"></i></span>
+                            <span title="Park"><i class="fas fa-tree"></i></span>
+                            <span title="Play Area"><i class="fas fa-child"></i></span>
+                            <span title="Power Backup"><i class="fas fa-bolt"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJUP11223</span>
+                            <button class="enquiry-btn-sm" data-project="Skyline Towers" data-price="₹95 L Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-type="penthouse" data-location="mumbai" data-status="new-launch" data-budget="above-5cr" data-bhk="5bhk">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?w=600" alt="Crown Penthouse">
+                        <div class="project-badge">Ultra Luxury</div>
+                        <div class="project-price">₹7.5 Cr Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Crown Penthouse" data-price="₹7.5 Cr Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Luxury Penthouse</div>
+                        <h3>Crown Penthouse</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Worli Sea Face, Mumbai</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 5 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 5500 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 4 Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Infinity Pool"><i class="fas fa-swimming-pool"></i></span>
+                            <span title="Helipad"><i class="fas fa-helicopter"></i></span>
+                            <span title="Spa"><i class="fas fa-spa"></i></span>
+                            <span title="Concierge"><i class="fas fa-concierge-bell"></i></span>
+                            <span title="Private Elevator"><i class="fas fa-elevator"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJMH44556</span>
+                            <button class="enquiry-btn-sm" data-project="Crown Penthouse" data-price="₹7.5 Cr Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-type="apartment" data-location="hyderabad" data-status="under-construction" data-budget="50l-1cr" data-bhk="3bhk">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=600" alt="Pearl Residences">
+                        <div class="project-badge">Pre-Launch</div>
+                        <div class="project-price">₹75 L Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Pearl Residences" data-price="₹75 L Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Premium Apartment</div>
+                        <h3>Pearl Residences</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> HITEC City, Hyderabad</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 2-3 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 1400-2000 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 1-2 Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Gym"><i class="fas fa-dumbbell"></i></span>
+                            <span title="Pool"><i class="fas fa-swimming-pool"></i></span>
+                            <span title="Jogging Track"><i class="fas fa-running"></i></span>
+                            <span title="Club"><i class="fas fa-glass-cheers"></i></span>
+                            <span title="Smart Home"><i class="fas fa-wifi"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJTS77889</span>
+                            <button class="enquiry-btn-sm" data-project="Pearl Residences" data-price="₹75 L Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-type="villa" data-location="pune" data-status="ready-to-move" data-budget="1cr-2cr" data-bhk="4bhk">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Emerald Villas">
+                        <div class="project-badge">Ready</div>
+                        <div class="project-price">₹1.8 Cr Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Emerald Villas" data-price="₹1.8 Cr Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Luxury Villa</div>
+                        <h3>Emerald Villas</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Hinjewadi, Pune</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 3-4 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 2800-3500 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 2 Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Garden"><i class="fas fa-tree"></i></span>
+                            <span title="Pool"><i class="fas fa-swimming-pool"></i></span>
+                            <span title="Club"><i class="fas fa-glass-cheers"></i></span>
+                            <span title="Gym"><i class="fas fa-dumbbell"></i></span>
+                            <span title="Sports"><i class="fas fa-basketball-ball"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJMH99001</span>
+                            <button class="enquiry-btn-sm" data-project="Emerald Villas" data-price="₹1.8 Cr Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card" data-type="plot" data-location="bangalore" data-status="new-launch" data-budget="under-50l" data-bhk="all">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600" alt="Green Valley Plots">
+                        <div class="project-badge">New Launch</div>
+                        <div class="project-price">₹35 L Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Green Valley Plots" data-price="₹35 L Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Premium Plot</div>
+                        <h3>Green Valley Plots</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Devanahalli, Bangalore</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-map"></i> 1200-2400 sq.ft</span>
+                            <span><i class="fas fa-road"></i> 40ft Road</span>
+                            <span><i class="fas fa-file-alt"></i> Clear Title</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Gated Community"><i class="fas fa-lock"></i></span>
+                            <span title="Garden"><i class="fas fa-tree"></i></span>
+                            <span title="Club"><i class="fas fa-glass-cheers"></i></span>
+                            <span title="Children Park"><i class="fas fa-child"></i></span>
+                            <span title="Temple"><i class="fas fa-place-of-worship"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJKA22334</span>
+                            <button class="enquiry-btn-sm" data-project="Green Valley Plots" data-price="₹35 L Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card" data-type="commercial" data-location="gurgaon" data-status="under-construction" data-budget="1cr-2cr" data-bhk="all">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600" alt="Business Bay">
+                        <div class="project-badge hot">High ROI</div>
+                        <div class="project-price">₹1.2 Cr Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Business Bay Commercial" data-price="₹1.2 Cr Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Commercial Space</div>
+                        <h3>Business Bay</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Cyber City, Gurgaon</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-store"></i> Office/Retail</span>
+                            <span><i class="fas fa-vector-square"></i> 500-5000 sq.ft</span>
+                            <span><i class="fas fa-car"></i> Ample Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Elevator"><i class="fas fa-elevator"></i></span>
+                            <span title="Power Backup"><i class="fas fa-bolt"></i></span>
+                            <span title="Cafeteria"><i class="fas fa-coffee"></i></span>
+                            <span title="Conference"><i class="fas fa-users"></i></span>
+                            <span title="Security"><i class="fas fa-shield-alt"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJHR55667</span>
+                            <button class="enquiry-btn-sm" data-project="Business Bay Commercial" data-price="₹1.2 Cr Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="project-card" data-type="apartment" data-location="delhi" data-status="new-launch" data-budget="50l-1cr" data-bhk="2bhk">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1567684014761-b65e2e59b9eb?w=600" alt="Metro Heights">
+                        <div class="project-badge">New Launch</div>
+                        <div class="project-price">₹65 L Onwards</div>
+                        <div class="project-overlay">
+                            <button class="enquiry-btn" data-project="Metro Heights" data-price="₹65 L Onwards"><i class="fas fa-envelope"></i> Enquire Now</button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-type">Smart Apartment</div>
+                        <h3>Metro Heights</h3>
+                        <p class="project-location"><i class="fas fa-map-marker-alt"></i> Dwarka Expressway, Delhi</p>
+                        <div class="project-features">
+                            <span><i class="fas fa-bed"></i> 2-3 BHK</span>
+                            <span><i class="fas fa-vector-square"></i> 1100-1600 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 1 Parking</span>
+                        </div>
+                        <div class="project-amenities-preview">
+                            <span title="Smart Home"><i class="fas fa-wifi"></i></span>
+                            <span title="Pool"><i class="fas fa-swimming-pool"></i></span>
+                            <span title="Gym"><i class="fas fa-dumbbell"></i></span>
+                            <span title="Park"><i class="fas fa-tree"></i></span>
+                            <span title="Security"><i class="fas fa-shield-alt"></i></span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="rera">RERA: PRJDL88990</span>
+                            <button class="enquiry-btn-sm" data-project="Metro Heights" data-price="₹65 L Onwards">Get Details <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No Projects Found</h3>
+                <p>Try adjusting your filters to see more results.</p>
+                <button class="btn btn-primary" id="resetFiltersBtn">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquiry Modal (same as index) -->
+    <div class="modal-overlay" id="enquiryModal">
+        <div class="modal">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <div class="modal-icon"><i class="fas fa-building"></i></div>
+                <h2>Get Instant Details</h2>
+                <p class="modal-project-name" id="modalProjectName">Project Name</p>
+                <p class="modal-project-price" id="modalProjectPrice">Price</p>
+            </div>
+            <form class="modal-form" id="enquiryForm">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name *</label>
+                    <input type="text" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-phone"></i> Phone Number *</label>
+                    <input type="tel" name="phone" placeholder="Enter your phone number" required pattern="[0-9]{10}">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email Address *</label>
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-comment"></i> Message</label>
+                    <textarea name="message" placeholder="I'm interested in this property..." rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp btn-full"><i class="fab fa-whatsapp"></i> Send Enquiry on WhatsApp</button>
+                <p class="form-note"><i class="fas fa-lock"></i> Your information is secure.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-building"></i></span>
+                        <span class="logo-text">Luxe<span>Realty</span></span>
+                    </div>
+                    <p>India's most trusted premium real estate company delivering luxury homes since 2005.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Popular Cities</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Mumbai</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Bangalore</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Delhi NCR</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hyderabad</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <p>+91 78885 25380</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>info@luxerealty.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeRealty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917888525380?text=Hi%20LuxeRealty!" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

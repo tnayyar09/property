@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LuxeRealty</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-left">
+                <span><i class="fas fa-phone-alt"></i> +91 78885 25380</span>
+                <span><i class="fas fa-envelope"></i> info@luxerealty.com</span>
+                <span><i class="fas fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</span>
+            </div>
+            <div class="top-right">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-building"></i></span>
+                <span class="logo-text">Luxe<span>Realty</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="tel:+917888525380" class="nav-cta"><i class="fas fa-phone-alt"></i> Call Now</a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1920');">
+        <div class="banner-overlay"></div>
+        <div class="container banner-content">
+            <h1>Contact <span>Us</span></h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Cards -->
+    <section class="contact-cards-section">
+        <div class="container">
+            <div class="contact-cards-grid">
+                <div class="contact-card">
+                    <div class="cc-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Visit Us</h3>
+                    <p>123, Luxe Tower, MG Road,<br>Mumbai, Maharashtra 400001</p>
+                    <a href="https://maps.google.com" target="_blank">Get Directions <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="contact-card">
+                    <div class="cc-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h3>Call Us</h3>
+                    <p>+91 78885 25380<br>+91 78885 25380</p>
+                    <a href="tel:+917888525380">Call Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="contact-card">
+                    <div class="cc-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email Us</h3>
+                    <p>info@luxerealty.com<br>sales@luxerealty.com</p>
+                    <a href="mailto:info@luxerealty.com">Send Email <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="contact-card">
+                    <div class="cc-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp</h3>
+                    <p>Quick response within<br>5 minutes guaranteed</p>
+                    <a href="https://wa.me/917888525380?text=Hi%20LuxeRealty!%20I%20want%20to%20enquire%20about%20properties." target="_blank">Chat Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="contact-main section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <div class="section-header left">
+                        <span class="section-tag"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+                        <h2>Send Us A <span>Message</span></h2>
+                        <p>Fill out the form below and our team will get back to you within 24 hours.</p>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> Full Name *</label>
+                                <input type="text" name="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-phone"></i> Phone Number *</label>
+                                <input type="tel" name="phone" placeholder="Your phone number" required pattern="[0-9]{10}">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-envelope"></i> Email Address *</label>
+                                <input type="email" name="email" placeholder="Your email address" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-tag"></i> Subject *</label>
+                                <select name="subject" required>
+                                    <option value="">Select Subject</option>
+                                    <option value="Property Enquiry">Property Enquiry</option>
+                                    <option value="Schedule Visit">Schedule Site Visit</option>
+                                    <option value="Investment Query">Investment Query</option>
+                                    <option value="Home Loan">Home Loan Assistance</option>
+                                    <option value="Feedback">Feedback</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-home"></i> Interested In</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="Apartment"> Apartment
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="Villa"> Villa
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="Penthouse"> Penthouse
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="Plot"> Plot
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interest" value="Commercial"> Commercial
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-rupee-sign"></i> Budget Range</label>
+                            <select name="budget">
+                                <option value="">Select Budget</option>
+                                <option value="Under 50L">Under ₹50 Lakhs</option>
+                                <option value="50L-1Cr">₹50L - ₹1 Crore</option>
+                                <option value="1Cr-2Cr">₹1Cr - ₹2 Crore</option>
+                                <option value="2Cr-5Cr">₹2Cr - ₹5 Crore</option>
+                                <option value="5Cr+">Above ₹5 Crore</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-comment"></i> Message *</label>
+                            <textarea name="message" placeholder="Tell us about your requirements..." rows="5" required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+                            <button type="button" class="btn btn-whatsapp" id="contactWhatsapp"><i class="fab fa-whatsapp"></i> Send via WhatsApp</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="contact-map-wrapper">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.11609823277!2d72.74109995709657!3d19.08219783958221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c6306644edc1%3A0x5da4ed8f8d648c69!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1699500000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="office-hours">
+                        <h3><i class="fas fa-clock"></i> Office Hours</h3>
+                        <ul>
+                            <li><span>Monday - Friday</span> <span>9:00 AM - 7:00 PM</span></li>
+                            <li><span>Saturday</span> <span>10:00 AM - 5:00 PM</span></li>
+                            <li><span>Sunday</span> <span>By Appointment Only</span></li>
+                        </ul>
+                    </div>
+                    <div class="branch-offices">
+                        <h3><i class="fas fa-building"></i> Branch Offices</h3>
+                        <div class="branch-list">
+                            <div class="branch-item">
+                                <h4>Bangalore Office</h4>
+                                <p>456, MG Road, Bangalore - 560001</p>
+                            </div>
+                            <div class="branch-item">
+                                <h4>Delhi NCR Office</h4>
+                                <p>789, Connaught Place, New Delhi - 110001</p>
+                            </div>
+                            <div class="branch-item">
+                                <h4>Hyderabad Office</h4>
+                                <p>321, Banjara Hills, Hyderabad - 500034</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-question-circle"></i> FAQ</span>
+                <h2>Frequently Asked <span>Questions</span></h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>How can I schedule a property visit?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can schedule a property visit by calling us at +91 78885 25380, filling out the contact form on our website, or sending us a WhatsApp message. Our team will arrange a convenient time for you.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Do you provide home loan assistance?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We have tie-ups with all major banks including SBI, HDFC, ICICI, and Axis Bank. Our team will help you get the best interest rates and process your home loan application seamlessly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Are all your projects RERA registered?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! All our projects are RERA registered and comply with all government regulations. You can verify the RERA numbers provided on each project listing on the respective state RERA website.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What is the booking process?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The booking process is simple: 1) Select your preferred unit, 2) Pay a token amount, 3) Complete KYC documentation, 4) Sign the agreement, 5) Follow the payment plan. Our sales team guides you through every step.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Do you charge any brokerage?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No, we do not charge any brokerage or hidden fees from buyers. The prices listed on our website are directly from the developers with complete transparency.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What after-sales support do you provide?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We provide comprehensive after-sales support including possession assistance, interior design guidance, property registration help, maintenance setup, and ongoing relationship management for any future needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-building"></i></span>
+                        <span class="logo-text">Luxe<span>Realty</span></span>
+                    </div>
+                    <p>India's most trusted premium real estate company delivering luxury homes since 2005.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="projects.html"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Popular Cities</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Mumbai</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Bangalore</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Delhi NCR</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hyderabad</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <p>+91 78885 25380</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>info@luxerealty.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeRealty. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917888525380?text=Hi%20LuxeRealty!" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
